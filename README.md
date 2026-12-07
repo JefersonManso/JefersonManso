@@ -54,15 +54,7 @@ Tenho experiência no desenvolvimento de APIs RESTful, modelagem de banco de dad
 
 ---
 
-## 📈 Estatísticas do GitHub
 
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=JefersonManso&show_icons=true&theme=radical&count_private=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JefersonManso&layout=compact&theme=radical"/>
-
-</div>
 
 ---
 
@@ -103,8 +95,6 @@ Atuar como Desenvolvedor Backend .NET, contribuindo para a construção de siste
 
 ## 📫 Contato
 
-📧 **Email:**  
-jefersonmansogomes@gmail.com
 
 💼 **LinkedIn:**  
 [linkedin.com/in/jeferson-gomes](https://www.linkedin.com/in/jeferson-gomes)
